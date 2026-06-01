@@ -5,7 +5,9 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import TargetProfiles from "@/components/TargetProfiles";
 import Roadmap from "@/components/Roadmap";
+import ChaosCalculator from "@/components/ChaosCalculator";
 import AboutMelissa from "@/components/AboutMelissa";
+import FAQ from "@/components/FAQ";
 import CheckoutModal from "@/components/CheckoutModal";
 import Footer from "@/components/Footer";
 import { MadeWithDyad } from "@/components/made-with-dyad";
@@ -31,8 +33,14 @@ const Index: React.FC = () => {
       {/* Live Roadmap Section - Matching 3.jpg */}
       <Roadmap />
 
+      {/* Interactive Chaos Calculator Tool */}
+      <ChaosCalculator />
+
       {/* About Melissa & Social Proof - Matching 4.jpg */}
       <AboutMelissa onOpenCheckout={openCheckout} />
+
+      {/* FAQ Accordions block */}
+      <FAQ />
 
       {/* Checkout Drawer/Modal Popover */}
       <CheckoutModal isOpen={isCheckoutOpen} onClose={closeCheckout} />
