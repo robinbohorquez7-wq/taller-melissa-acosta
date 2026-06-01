@@ -7,7 +7,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { HelpCircle, Sparkles } from "lucide-react";
+import { HelpCircle } from "lucide-react";
 
 const FAQ: React.FC = () => {
   const faqs = [
@@ -34,36 +34,36 @@ const FAQ: React.FC = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 bg-neutral-950 border-t border-amber-500/10 relative">
+    <section className="py-20 md:py-28 bg-white border-t border-neutral-200 relative">
       <div className="max-w-3xl mx-auto px-4 relative z-10">
         
         {/* Title */}
         <div className="text-center max-w-xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-1.5 text-amber-400 text-xs font-mono uppercase tracking-widest mb-3">
-            <HelpCircle className="w-4 h-4" />
+          <div className="inline-flex items-center gap-1.5 text-amber-700 text-xs font-mono uppercase tracking-widest mb-3 font-bold">
+            <HelpCircle className="w-4 h-4 animate-pulse" />
             <span>Respuestas Claras</span>
           </div>
-          <h2 className="font-serif font-black text-3xl md:text-5xl text-white tracking-tight">
+          <h2 className="font-serif font-black text-3xl md:text-5xl text-neutral-900 tracking-tight">
             Preguntas Frecuentes
           </h2>
-          <p className="text-neutral-400 text-xs md:text-sm font-mono mt-3 uppercase tracking-wider">
+          <p className="text-neutral-500 text-xs md:text-sm font-mono mt-3 uppercase tracking-wider font-semibold">
             Todo lo que necesitas saber antes de reservar
           </p>
         </div>
 
         {/* Accordion container */}
-        <div className="p-6 md:p-8 rounded-2xl bg-neutral-900/40 border border-neutral-800">
+        <div className="p-6 md:p-8 rounded-2xl bg-neutral-50 border border-neutral-200">
           <Accordion type="single" collapsible className="w-full space-y-4">
             {faqs.map((faq, idx) => (
               <AccordionItem
                 key={idx}
                 value={`faq-${idx}`}
-                className="border-b border-neutral-800 last:border-none pb-2"
+                className="border-b border-neutral-200 last:border-none pb-2"
               >
-                <AccordionTrigger className="text-left font-serif font-bold text-neutral-100 hover:text-amber-400 text-base md:text-lg py-4 transition-colors">
+                <AccordionTrigger className="text-left font-serif font-bold text-neutral-800 hover:text-amber-700 text-base md:text-lg py-4 transition-colors">
                   {faq.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-neutral-400 text-sm md:text-base leading-relaxed pt-2 pb-4">
+                <AccordionContent className="text-neutral-600 text-sm md:text-base leading-relaxed pt-2 pb-4">
                   {faq.a}
                 </AccordionContent>
               </AccordionItem>

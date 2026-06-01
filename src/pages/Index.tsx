@@ -19,24 +19,24 @@ const Index: React.FC = () => {
   const closeCheckout = () => setIsCheckoutOpen(false);
 
   return (
-    <div className="min-h-screen bg-neutral-950 text-neutral-100 flex flex-col font-sans selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
+    <div className="min-h-screen bg-neutral-50 text-neutral-900 flex flex-col font-sans selection:bg-amber-500/10 selection:text-amber-900 overflow-x-hidden">
       
       {/* Dynamic Header */}
       <Header onOpenCheckout={openCheckout} />
 
-      {/* Hero Section - Matching 1.jpg */}
+      {/* Hero Section - Light & Sophisticated */}
       <Hero onOpenCheckout={openCheckout} />
 
-      {/* Target Profiles Section - Matching 2.jpg */}
+      {/* Target Profiles Section - White minimal cards */}
       <TargetProfiles />
 
-      {/* Live Roadmap Section - Matching 3.jpg */}
+      {/* Live Roadmap Section - Crisp Timeline */}
       <Roadmap />
 
-      {/* Interactive Chaos Calculator Tool */}
+      {/* Interactive Chaos Calculator Tool - Clean interactive layout */}
       <ChaosCalculator />
 
-      {/* About Melissa & Social Proof - Matching 4.jpg */}
+      {/* About Melissa & Social Proof - Premium Editorial look */}
       <AboutMelissa onOpenCheckout={openCheckout} />
 
       {/* FAQ Accordions block */}
@@ -49,7 +49,7 @@ const Index: React.FC = () => {
       <Footer onOpenCheckout={openCheckout} />
 
       {/* Made with Dyad branding */}
-      <div className="bg-neutral-950 py-4 border-t border-neutral-900/40">
+      <div className="bg-neutral-100 py-4 border-t border-neutral-200">
         <MadeWithDyad />
       </div>
     </div>
